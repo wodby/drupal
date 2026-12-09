@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BASE_IMAGE_REVISION: r25
+  BASE_IMAGE_REVISION: r26
   DRUPAL11: '11.4.14'
   DRUPAL10: '10.6.23'
 
