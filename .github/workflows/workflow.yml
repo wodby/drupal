@@ -20,7 +20,7 @@ concurrency:
 
 env:
   BASE_IMAGE_REVISION: r26
-  DRUPAL11: '11.4.14'
+  DRUPAL11: '11.5.0'
   DRUPAL10: '10.6.23'
 
 jobs:
