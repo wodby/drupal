@@ -1,4 +1,4 @@
-DRUPAL_VER ?= 11.5.0
+DRUPAL_VER ?= 11.5.1
 
 # Accept legacy build arguments during the image revision transition.
 BASE_IMAGE_REVISION ?= $(BASE_IMAGE_STABILITY_TAG)
