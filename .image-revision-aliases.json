@@ -4,6 +4,34 @@
   "versions": [
     {
       "version": {
+        "env": "DRUPAL12"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}-8.5",
+            "{major}-8.5"
+          ],
+          "full": "{version}-8.5"
+        },
+        {
+          "short": [
+            "{minor}",
+            "{major}"
+          ],
+          "full": "{version}"
+        },
+        {
+          "short": [
+            "{minor}-8",
+            "{major}-8"
+          ],
+          "full": "{version}-8"
+        }
+      ]
+    },
+    {
+      "version": {
         "env": "DRUPAL11"
       },
       "variants": [

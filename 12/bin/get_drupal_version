@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+set -e
+
+if [[ -n "${DEBUG}" ]]; then
+    set -x
+fi
+
+drupal_root=$1
+
+if [[ -z "${drupal_root}" ]]; then
+    drupal_root="${APP_ROOT}/web"
+fi
+
+# Drush 15 has no status command before a site is installed, so read the
+# version constant from core instead.
+grep -oE "const VERSION = '[^']+'" "${drupal_root}/core/lib/Drupal.php" | grep -oE '[0-9]+(\.[0-9]+){1,2}'
