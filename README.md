@@ -23,6 +23,7 @@ Overview:
 
 | Supported tags and respective `Dockerfile` links                                                             | Drupal | PHP |
 |--------------------------------------------------------------------------------------------------------------|--------|-----|
+| `12-8.5`, `12-8`, `12` [_(Dockerfile)_](https://github.com/wodby/drupal/tree/master/12/Dockerfile)           | 12     | 8.5 |
 | `11-8.5`, `11-8`, `11`, `latest` [_(Dockerfile)_](https://github.com/wodby/drupal/tree/master/11/Dockerfile) | 11     | 8.5 |
 | `11-8.4` [_(Dockerfile)_](https://github.com/wodby/drupal/tree/master/11/Dockerfile)                         | 11     | 8.4 |
 | `11-8.3` [_(Dockerfile)_](https://github.com/wodby/drupal/tree/master/11/Dockerfile)                         | 11     | 8.3 |
@@ -47,6 +48,18 @@ All images built for `linux/amd64` and `linux/arm64`
 | `DRUPAL_TRUSTED_HOST_PATTERNS` | `'\\.localhost$', '\\.local$', '\\.loc$'` |
 
 See [wodby/drupal-php](https://github.com/wodby/drupal-php) for all variables.
+
+## Drupal 12 and Drush 15
+
+Drupal 12 images use PHP 8.5 and Drush 15, which is currently a release
+candidate. Drush 15 runs only through Drupal core's `dr` command: run `dr`
+instead of `drush`, for example `dr cache:rebuild`. Drush commands are
+available once the site is installed; install a new site with the web
+installer. The images set `DRUPAL_VERSION=12`, so the
+[wodby/drupal-php](https://github.com/wodby/drupal-php) actions use `dr`.
+
+Drupal 12 turns off HTML5 form validation by default, and its generated
+settings keep that default.
 
 ## HTML5 form validation
 
